@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Медитация и мантра ОМ — Медитация: основы теории и практики</title>
+  <meta name="description" content="Маха-мантра ОМ: слово, которое было первым, космическая вибрация, сочетание с медитативной ходьбой и личная мантра ученика.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='44' fill='%2314173a'/><circle cx='50' cy='50' r='26' fill='%23c39a4d'/><circle cx='50' cy='50' r='10' fill='%23f8f4ec'/></svg>">
+</head>
+<body>
+
+  <!-- Шапка -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">ॐ</span>
+        Медитация<span style="color:var(--gold)">.</span>
+      </a>
+      <button class="burger" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="theory.html">Теория</a></li>
+          <li><a href="practice.html">Практика</a></li>
+          <li><a href="mantra.html">Мантра</a></li>
+          <li><a href="about.html">О книге</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Подзаголовок -->
+  <section class="page-hero">
+    <img class="bg" src="mantra.png" alt="Мандала со знаком ОМ">
+    <div class="container">
+      <p class="crumbs"><a href="index.html">Главная</a> / Мантра</p>
+      <span class="kicker">Глава · Медитация и мантра</span>
+      <h1>ОМ — слово, которое было первым</h1>
+      <p class="lead">По ведической концепции планеты Вселенной и планы сознания
+        характеризуются не только различной интенсивностью вибраций света,
+        но и различными звуковыми характеристиками.</p>
+    </div>
+  </section>
+
+  <!-- ОМ как маха-мантра -->
+  <section class="section">
+    <div class="container two-col">
+      <div class="prose reveal">
+        <span class="eyebrow">Маха-мантра</span>
+        <h2 style="margin-bottom:18px">«ОМ» — источник всех мантр</h2>
+        <p>«Маха-мантра» означает, что ОМ является источником всех мантр, самой
+           главной из мантр. В ведической традиции считается, что Вселенная,
+           всё сущее, сами Боги произошли из ОМ — <strong>это то слово, которое
+           было первым</strong>.</p>
+        <p>Если вы приблизительно произнесёте ОМ (приближаясь к «А-У-М»), то
+           произведёте реальную, вполне ощутимую и неслышимую форму звука.
+           ОМ есть отражение первоосновы космической вибрации, находящейся
+           на грани нашего восприятия. ОМ — это самая могущественная и священная
+           мантра. Повторяя её, медитируя на неё, человек преодолевает влияние
+           космической несвободы и соединяется с высшими силами.</p>
+        <p>Мантра ОМ и в православии (при правильном произношении очень схожа
+           по звучанию) — разницу можно отнести на различия культур, характеров,
+           даже в физическом строении. Ученик, повторяя слово множество раз,
+           тем самым производит в тонких телах изменения, гармонизирующие
+           и восстанавливающие их.</p>
+      </div>
+      <div class="om-hero-art reveal d1">
+        <div class="om-disc">
+          <span class="om-glyph">ॐ</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Звук -->
+  <section class="section alt">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Настройка</span>
+        <h2>Послушайте вибрацию</h2>
+        <p>Небольшой звуковой генератор на чистом JavaScript: низкая базовая частота
+           и её гармоника создают протяжный, тягучий тон для настройки на практику.
+           Звук запускается кнопкой — и останавливается ею же.</p>
+      </div>
+      <div style="text-align:center" class="reveal">
+        <button class="btn btn-dark" id="om-play" type="button" aria-pressed="false">▶ Слушать вибрацию ОМ</button>
+        <p style="margin-top:14px; color:var(--muted); font-size:14px">
+          Рекомендуется умеренная громкость и наушники.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Практика мантры -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Практика</span>
+        <h2>Как работает мантра-медитация</h2>
+        <p>Практика мантры-медитации ОМ очень разнообразна: она легко укладывается
+           в рамки любой медитации, либо предваряя, либо завершая её.</p>
+      </div>
+      <ol class="numbered">
+        <li><p><strong>Ритм созвучен космическому.</strong> Ритм любой мантры должен быть
+           созвучен космическому ритму. Особенно хорошо мантра ОМ сочетается
+           с медитативной ходьбой: это соединение позволяет максимально быстро
+           и эффективно достичь медитативного состояния, отключиться от
+           повседневных забот.</p></li>
+        <li><p><strong>Ежедневная отдача энергии.</strong> Мантра — своего рода ворота,
+           связывающие индивидуальное сознание с космическим сверхсознанием.
+           Для того чтобы эти ворота исправно работали, требуется ежедневная
+           отдача энергии — и тогда в ответ энергия мантры будет платить,
+           увеличивая энергию ученика.</p></li>
+        <li><p><strong>Слова заряжены энергией.</strong> Считается, что слова мантр
+           заряжены энергией, которую нельзя воспринять чувствами, но которая
+           будет действовать независимо от того, создаём мы смысл мантры или нет.
+           Хотя признаётся: мантра будет работать намного эффективнее,
+           если произносить её осознанно.</p></li>
+        <li><p><strong>ОМ как камертон.</strong> Используйте мантру ОМ как своего рода
+           камертон: прислушайтесь, как звучит ваша душа рядом с ним, и вы
+           сможете выбрать свою личную мантру — слово, которое отвечает
+           потребностям того или иного момента вашей жизни.</p></li>
+        <li><p><strong>Начинайте и завершайте ОМом.</strong> Это слово — имя Бога,
+           с него надо начинать, им же надо заканчивать каждую свою
+           мантру-медитацию.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Осторожность -->
+  <section class="section dark">
+    <div class="container two-col">
+      <div class="prose reveal" style="max-width:60ch">
+        <span class="eyebrow">Предостережение</span>
+        <h2 style="margin-bottom:18px;color:#f6efe0">С мантрами — осторожно</h2>
+        <p style="color:rgba(239,232,216,.78)">С мантрами, особенно сложносоставными,
+           нужно быть предельно осторожным: как с их звуковыми оболочками, так и
+           со смыслом. Но единственное, что можно утверждать наверняка: с мантрами
+           нужен опыт работы. Этот опыт поможет определить состояние, в котором вы
+           находитесь под действием записи мантры, и вы быстро определите свою
+           готовность и утвердитесь в правильности пути.</p>
+        <p style="color:rgba(239,232,216,.78)">Мантра-медитация — самый короткий,
+           самый сильнодействующий и практичный из всех описанных в книге подходов.
+           Поэтому будьте бдительны ко всем изречённым словам, которые рождает
+           ваше сердце, — они объяснимы и мистериофичны, и они производят в вашем
+           сознании великие перемены.</p>
+        <a class="btn btn-gold" href="practice.html" style="margin-top:10px">Вернуться к каталогу</a>
+      </div>
+      <div class="stats reveal d1">
+        <div class="stat"><b>136,1 Гц</b><span>«частота ОМ» в звуковом генераторе</span></div>
+        <div class="stat"><b>А-У-М</b><span>приближённое произношение</span></div>
+        <div class="stat"><b>1</b><span>слово, которое было первым</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Подвал -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Медитация: основы теории и практики</h4>
+          <p>Интерактивный сайт, созданный по мотивам книги А. Архана
+             (Минск: ООО «Вида-Н», 2003. — 304 с.). Материалы сайта носят
+             просветительский характер и не заменяют книгу.</p>
+        </div>
+        <div>
+          <h4>Разделы</h4>
+          <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="theory.html">Теория</a></li>
+            <li><a href="practice.html">Практика</a></li>
+            <li><a href="mantra.html">Мантра ОМ</a></li>
+            <li><a href="about.html">О книге</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Начните с простого</h4>
+          <ul>
+            <li><a href="practice.html#breath">Дыхательные медитации</a></li>
+            <li><a href="practice.html#static">Статические позы</a></li>
+            <li><a href="mantra.html">Вибрация ОМ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-note">
+        <span>© <span data-year>2026</span> · Сайт по мотивам книги</span>
+        <span>UntoldArchive.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

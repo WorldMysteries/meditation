@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Практика медитации — каталог медитаций</title>
+  <meta name="description" content="Каталог из 30+ медитаций по книге «Медитация: основы теории и практики»: статические, телесные, дыхательные, для расширения сознания, динамические и повышенной сложности.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='44' fill='%2314173a'/><circle cx='50' cy='50' r='26' fill='%23c39a4d'/><circle cx='50' cy='50' r='10' fill='%23f8f4ec'/></svg>">
+</head>
+<body>
+
+  <!-- Шапка -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">ॐ</span>
+        Медитация<span style="color:var(--gold)">.</span>
+      </a>
+      <button class="burger" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="theory.html">Теория</a></li>
+          <li><a href="practice.html">Практика</a></li>
+          <li><a href="mantra.html">Мантра</a></li>
+          <li><a href="about.html">О книге</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Подзаголовок -->
+  <section class="page-hero">
+    <img class="bg" src="practice.png" alt="Пламя свечи в тишине">
+    <div class="container">
+      <p class="crumbs"><a href="index.html">Главная</a> / Практика</p>
+      <span class="kicker">Глава 2 · Практика медитации</span>
+      <h1>Каталог медитаций</h1>
+      <p class="lead">Более тридцати практик: статические позы, медитации на телесных
+        ощущениях и дыхании, практики для расширения сознания, динамические медитации
+        и медитации повышенного уровня сложности. У каждой — номер страницы в книге.</p>
+    </div>
+  </section>
+
+  <!-- Как практиковать -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Прежде чем начать</span>
+        <h2>Три правила практики</h2>
+        <p>Разделы книги о техниках начинаются одинаково — с простых условий,
+           без которых любая практика остаётся формальностью.</p>
+      </div>
+      <div class="cards">
+        <article class="card reveal">
+          <div class="icon">🪷</div>
+          <h3>Удобная поза</h3>
+          <p>Классические статические позы — Падмасана и Сиддхасана — лишь основа.
+             Спина распрямлена в поясничной области, тело устойчиво, дыхание свободно.</p>
+        </article>
+        <article class="card reveal d1">
+          <div class="icon">🔁</div>
+          <h3>Ежедневность</h3>
+          <p>Из кирпичиков ежедневных медитаций строится светлое здание духа.
+             Лучше десять спокойных минут каждый день, чем два часа раз в месяц.</p>
+        </article>
+        <article class="card reveal d2">
+          <div class="icon">🧘</div>
+          <h3>Отрешённость</h3>
+          <p>Наблюдайте образы как бы со стороны: не комментируйте, не сравнивайте
+             и не осуждайте. Смотрите вперёд и наслаждайтесь прогулкой на лодке жизни.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Каталог -->
+  <section class="section alt" id="catalog">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Глава 2</span>
+        <h2>Выберите свою медитацию</h2>
+        <p>Фильтр по разделам книги и поиск по названию. Номер страницы отсылает
+           к соответствующему месту в книге.</p>
+      </div>
+
+      <div class="filter-bar reveal">
+        <button class="chip active" data-filter="all" type="button">Все</button>
+        <button class="chip" data-filter="static" type="button">Статические</button>
+        <button class="chip" data-filter="body" type="button">Телесные ощущения</button>
+        <button class="chip" data-filter="breath" type="button">Дыхание</button>
+        <button class="chip" data-filter="mind" type="button">Расширение сознания</button>
+        <button class="chip" data-filter="dynamic" type="button">Динамические</button>
+        <button class="chip" data-filter="advanced" type="button">Повышенной сложности</button>
+        <span class="search-box"><input id="med-search" type="search" placeholder="Поиск по названию…" aria-label="Поиск медитации"></span>
+        <span class="result-count" id="med-count"></span>
+      </div>
+
+      <div class="cat-grid">
+
+        <!-- СТАТИЧЕСКИЕ -->
+        <article class="med-card reveal" data-cat="static">
+          <div class="med-top"><span class="med-cat">Статические</span><span class="med-page">стр. 77</span></div>
+          <h3>Падмасана (поза лотоса)</h3>
+          <p>Классическая статическая поза: сидя на полу, согните левую голень и колено
+             и поместите стопу на правое бедро; можно располагать ноги и в обратной
+             очередности. Распрямите поясничную область и область груди.</p>
+        </article>
+
+        <article class="med-card reveal" data-cat="static">
+          <div class="med-top"><span class="med-cat">Статические</span><span class="med-page">стр. 81</span></div>
+          <h3>Сиддхасана</h3>
+          <p>«Совершенная поза»: пятка прижимается к промежности, взгляд направлен
+             внутрь себя. Одна из главных статических поз, в которых отрабатывается
+             неподвижность и концентрация.</p>
+        </article>
+
+        <article class="med-card reveal" data-cat="static">
+          <div class="med-top"><span class="med-cat">Статические</span><span class="med-page">стр. 130</span></div>
+          <h3>Укрепление и восстановление ауры</h3>
+          <p>Медитация, рассчитанная на формирование внутренней ситуации приёма
+             энергии изобилия и её главного компонента — не-деяния как инструмента
+             божественных сил.</p>
+        </article>
+
+        <article class="med-card reveal" data-cat="static">
+          <div class="med-top"><span class="med-cat">Статические</span><span class="med-page">стр. 133</span></div>
+          <h3>Создание облака общения</h3>
+          <p>Практика мягкого расширения своего психо-энергетического поля
+             для гармонизации контакта с окружающими людьми.</p>
+        </article>
+
+        <article class="med-card reveal" data-cat="static">
+          <div class="med-top"><span class="med-cat">Статические</span><span class="med-page">стр. 134</span></div>
+          <h3>Включение резервов организма и психики</h3>
+          <p>Мобилизующая медитация: сознательная настройка, которая открывает
+             скрытые резервы тела и психики перед важными задачами дня.</p>
+        </article>
+
+        <article class="med-card reveal" data-cat="static">
+          <div class="med-top"><span class="med-cat">Статические</span><span class="med-page">стр. 136</span></div>
+          <h3>Тотальная улыбка</h3>
+          <p>Лёгкая, но мощная практика доброжелательности: волна улыбки проходит
+             по всему телу от лица до стоп, снимая внутренние зажимы.</p>
+        </article>
+
+        <article class="med-card reveal" data-cat="static">
+          <div class="med-top"><span class="med-cat">Статические</span><span class="med-page">стр. 138</span></div>
+          <h3>Концентрация на пламени свечи</h3>
+          <p>Тренировка внимания: взгляд фиксируется на огоньке свечи, пока образ
+             не начнёт удерживаться внутренним взором с закрытыми глазами.</p>
+        </article>
+
+        <article class="med-card reveal" data-cat="static">
+          <div class="med-top"><span class="med-cat">Статические</span><span class="med-page">стр. 141</span></div>
+          <h3>Рабочая медитация</h3>
+          <p>Медитация для будней: полное присутствие в текущем деле, когда работа
+             становится практикой внимания, а не источником стресса.</p>
+        </article>
+
+        <article class="med-card reveal" data-cat="static">
+          <div class="med-top"><span class="med-cat">Статические</span><span class="med-page">стр. 143</span></div>
+          <h3>Медитация чистого экрана</h3>
+          <p>Очищение сознания от информационного шума: мысли, как кадры на экране,
+             признаются, отпускаются — и экран возвращается к исходной пустоте.</p>
+        </article>
+
+        <article class="med-card reveal" data-cat="static">
+          <div class="med-top"><span class="med-cat">Статические</span><span class="med-page">стр. 147</span></div>
+          <h3>Медитация путешествия</h3>
+          <p>Управляемое внутреннее путешествие: сознание отправляется в путь
+             по выбранным образам, развивая гибкость внимания и воображения.</p>
+        </article>
+
+        <article class="med-card reveal" data-cat="static">
+          <div class="med-top"><span class="med-cat">Статические</span><span class="med-page">стр. 149</span></div>
+          <h3>Наполнение сознания для его очищения</h3>
+          <p>Парадоксальная практика: чтобы очистить сознание, его сначала сознательно
+             наполняют — и наблюдают, как лишнее уходит само.</p>
+        </article>
+
+        <!-- ТЕЛЕСНЫЕ -->
+        <article class="med-card reveal" data-cat="body">
+          <div class="med-top"><span class="med-cat">Телесные ощущения</span><span class="med-page">стр. 153</span></div>
+          <h3>Медитация с релаксацией</h3>
+          <p>Последовательное расслабление мышц как вход в медитативное состояние:
+             тело успокаивается — вслед за ним успокаивается и ум.</p>
+        </article>
+
+        <article class="med-card reveal" data-cat="body">
+          <div class="med-top"><span class="med-cat">Телесные ощущения</span><span class="med-page">стр. 157</span></div>
+          <h3>Сканирование 30 частей тела</h3>
+          <p>Внимание методично проходит по тридцати участкам тела от макушки до стоп,
+             отмечая ощущения и отпуская напряжение в каждой из них.</p>
+        </article>
+
+        <article class="med-card reveal" data-cat="body">
+          <div class="med-top"><span class="med-cat">Телесные ощущения</span><span class="med-page">стр. 160</span></div>
+          <h3>Медитация во время приёма пищи</h3>
+          <p>Еда как практика: вкус, запах, текстура и движение прожевывания
+             осознаются полностью — и приём пищи становится моментом тишины.</p>
+        </article>
+
+        <!-- ДЫХАНИЕ -->
+        <article class="med-card reveal" data-cat="breath">
+          <div class="med-top"><span class="med-cat">Дыхание</span><span class="med-page">стр. 166</span></div>
+          <h3>Наблюдаемая долина</h3>
+          <p>Созерцание внутреннего пейзажа в ритме дыхания: долина наполняется
+             покоем на вдохе и освобождается от лишнего на выдохе.</p>
+        </article>
+
+        <article class="med-card reveal" data-cat="breath">
+          <div class="med-top"><span class="med-cat">Дыхание</span><span class="med-page">стр. 167</span></div>
+          <h3>Подсчёт вдохов</h3>
+          <p>Простейший якорь для внимания: каждый выдох получает номер,
+             а сбившийся счёт — не ошибка, а тренировка возвращения.</p>
+          <div class="med-steps">
+            <button class="toggle" type="button" data-target="steps-breath" aria-expanded="false">Как практиковать</button>
+            <ol id="steps-breath">
+              <li>Примите удобную медитационную позу и закройте глаза.</li>
+              <li>Дышите свободно, ничего не изменяя в ритме дыхания.</li>
+              <li>На каждом выдохе безмолвно отсчитывайте: «один», «два»… до десяти.</li>
+              <li>Если сбились — спокойно начните счёт заново с единицы.</li>
+              <li>Оставайтесь в практике 10–15 минут, затем выйдите из медитации и откройте глаза.</li>
+            </ol>
+          </div>
+        </article>
+
+        <article class="med-card reveal" data-cat="breath">
+          <div class="med-top"><span class="med-cat">Дыхание</span><span class="med-page">стр. 171</span></div>
+          <h3>Даосская медитация дыхания и пути</h3>
+          <p>Даосская традиция соединяет дыхание с движением внимания по внутренним
+             путям тела — энергия следует за концентрацией.</p>
+        </article>
+
+        <article class="med-card reveal" data-cat="breath">
+          <div class="med-top"><span class="med-cat">Дыхание</span><span class="med-page">стр. 175</span></div>
+          <h3>Очищение дыхания</h3>
+          <p>Дыхание как метла для психики: серия выдохов «выметает» накопившееся
+             за день напряжение и возвращает лёгкость.</p>
+        </article>
+
+        <article class="med-card reveal" data-cat="breath">
+          <div class="med-top"><span class="med-cat">Дыхание</span><span class="med-page">стр. 179</span></div>
+          <h3>Полное дыхание</h3>
+          <p>Низ живота, грудь и ключицы включаются в единый плавный цикл —
+             объём вдоха растёт, а ум приходит в равновесие.</p>
+        </article>
+
+        <article class="med-card reveal" data-cat="breath">
+          <div class="med-top"><span class="med-cat">Дыхание</span><span class="med-page">стр. 182</span></div>
+          <h3>Короткое дыхание</h3>
+          <p>Дробные, короткие циклы дыхания для быстрой перенастройки сознания
+             в течение дня — практика на несколько минут.</p>
+        </article>
+
+        <!-- РАСШИРЕНИЕ СОЗНАНИЯ -->
+        <article class="med-card reveal" data-cat="mind">
+          <div class="med-top"><span class="med-cat">Расширение сознания</span><span class="med-page">стр. 189</span></div>
+          <h3>Медитация разряженного плана</h3>
+          <p>Работа с «разряженным» состоянием пространства: внимание удерживается
+             на пустоте между образами, где рождается ясность.</p>
+        </article>
+
+        <article class="med-card reveal" data-cat="mind">
+          <div class="med-top"><span class="med-cat">Расширение сознания</span><span class="med-page">стр. 195</span></div>
+          <h3>Визуализация божества</h3>
+          <p>Классическая практика высших традиций: сотворённый внутренний образ
+             становится проводником к состоянию, которое он символизирует.</p>
+        </article>
+
+        <article class="med-card reveal" data-cat="mind">
+          <div class="med-top"><span class="med-cat">Расширение сознания</span><span class="med-page">стр. 200</span></div>
+          <h3>Осознание своего истинного «Я»</h3>
+          <p>Практика вопроса «кто я?»: роли, имена и оценки последовательно
+             снимаются, пока не остаётся чистое свидетель.</p>
+        </article>
+
+        <article class="med-card reveal" data-cat="mind">
+          <div class="med-top"><span class="med-cat">Расширение сознания</span><span class="med-page">стр. 203</span></div>
+          <h3>Медитация внутреннего наблюдателя</h3>
+          <p>Все наши беды — от невмешательства, непривитости и неосознанности.
+             Эта практика развивает постоянного свидетеля, который видит события
+             жизни, не вовлекаясь в них эмоционально.</p>
+        </article>
+
+        <!-- ДИНАМИЧЕСКИЕ -->
+        <article class="med-card reveal" data-cat="dynamic">
+          <div class="med-top"><span class="med-cat">Динамические</span><span class="med-page">стр. 216</span></div>
+          <h3>Медитативная ходьба</h3>
+          <p>Особенно хорошо сочетается с мантрой ОМ: ритм шагов настраивается
+             на космический ритм, и состояние медитации достигается очень быстро.</p>
+        </article>
+
+        <article class="med-card reveal" data-cat="dynamic">
+          <div class="med-top"><span class="med-cat">Динамические</span><span class="med-page">стр. 224</span></div>
+          <h3>Медитативный бег</h3>
+          <p>Ровный, неторопливый бег с переключением внимания на дыхание
+             и ритм шагов: тело работает, сознание отдыхает.</p>
+        </article>
+
+        <article class="med-card reveal" data-cat="dynamic">
+          <div class="med-top"><span class="med-cat">Динамические</span><span class="med-page">стр. 229</span></div>
+          <h3>Медитация в танце</h3>
+          <p>Свободное движение под музыку как путь растворения «Я»: танец
+             продолжается, пока не останется только движение и тишина.</p>
+        </article>
+
+        <article class="med-card reveal" data-cat="dynamic">
+          <div class="med-top"><span class="med-cat">Динамические</span><span class="med-page">стр. 250</span></div>
+          <h3>Медитация на сакральную чакру</h3>
+          <p>Концентрация на сакральном энергетическом центре: тепло, вибрации
+             и образы, которые приносит удержание внимания.</p>
+        </article>
+
+        <article class="med-card reveal" data-cat="dynamic">
+          <div class="med-top"><span class="med-cat">Динамические</span><span class="med-page">стр. 252</span></div>
+          <h3>Медитация на сердечную чакру</h3>
+          <p>Практика сердечного центра: внимание к зоне груди раскрывает
+             состояние любви и связи со всем живым.</p>
+        </article>
+
+        <!-- ПОВЫШЕННОЙ СЛОЖНОСТИ -->
+        <article class="med-card reveal" data-cat="advanced">
+          <div class="med-top"><span class="med-cat">Повышенной сложности</span><span class="med-page">стр. 271</span></div>
+          <h3>Медитация третьего глаза</h3>
+          <p>Мать-природа наделяет нас сильными крыльями, которые позволяют выйти
+             из «клетки». Медитация третьего глаза даёт силы, необходимые, чтобы
+             распрямить скорлупу и расправить крылья, несущие в бесконечную
+             светлую даль.</p>
+        </article>
+
+        <article class="med-card reveal" data-cat="advanced">
+          <div class="med-top"><span class="med-cat">Повышенной сложности</span><span class="med-page">стр. 273</span></div>
+          <h3>Чаша изобилия</h3>
+          <p>Медитация на формирование внутренней ситуации приёма энергии изобилия.
+             Все попытки решить вопросы чисто внешними средствами приведут никуда:
+             действует закон «какая вера, так и близка».</p>
+          <div class="med-steps">
+            <button class="toggle" type="button" data-target="steps-chalice" aria-expanded="false">Показать шаги (12)</button>
+            <ol id="steps-chalice">
+              <li>Примите удобную медитационную позу.</li>
+              <li>Закройте глаза и представьте живописную местность в солнечный день. Справа течёт речка; идите вдоль берега, пока не увидите переход на другой берег — пусть сознание само выберет, что это будет.</li>
+              <li>Начните переходить реку, но остановитесь посередине: посмотрите, как солнце отражается в воде, зачерпните кристально чистую воду, изучите дно — ил, песок или галька? Слейтесь с миром, созданным подсознанием.</li>
+              <li>Перейдите на другой берег — он представляет ваше созидательное подсознание. Идите по дороге к лесу и войдите в него: солнце сквозь листву, пение птиц, аромат воздуха.</li>
+              <li>Дорога приведёт к горной пещере в огромном кристалле. Войдите внутрь — всё блестит и переливается, звенит прекрасная музыка. Идите к яркому свету из открытого прохода во вторую пещеру.</li>
+              <li>В центре пещеры стоит пьедестал, а на нём — прекрасная чаша, сверкающая в пучке света. Из чего она сделана? Украшена ли драгоценными камнями? Наполнена ли чудотворной жидкостью?</li>
+              <li>Подойдите и поднимите чашу. Осознайте любое сопротивление: это ваш страх взять своё. Визуализируйте, как страх превращается в пузырьки жидкости — они поднимаются и исчезают.</li>
+              <li>Испейте жидкость столько, сколько сможете: чаша никогда не опустеет, ведь ваша вера в себя основана на единстве со всем сущим — неисчерпаемом источнике энергии.</li>
+              <li>Визуализируйте символ своих желаний и опустите его в чашу: он множится, пока жидкость не начинает переливаться через край, заполняя пещеру.</li>
+              <li>Поставьте чашу на место и почувствуйте благодарность за богатство, которое было вам даровано.</li>
+              <li>Выйдите из пещеры, через лес вернитесь к реке, перейдите её и возвращайтесь в свою комнату.</li>
+              <li>Выйдите из медитации и откройте глаза.</li>
+            </ol>
+          </div>
+        </article>
+
+        <article class="med-card reveal" data-cat="advanced">
+          <div class="med-top"><span class="med-cat">Повышенной сложности</span><span class="med-page">стр. 278</span></div>
+          <h3>Подготовка к реинкарнации</h3>
+          <p>Концепция реинкарнации вызывает много споров, и для тех, кто считает
+             её жизненно целесообразной, книга предлагает практику прощания
+             с прошлым воплощением.</p>
+          <div class="med-steps">
+            <button class="toggle" type="button" data-target="steps-reinc" aria-expanded="false">Показать шаги (первый вариант)</button>
+            <ol id="steps-reinc">
+              <li>Примите удобную медитационную позу.</li>
+              <li>Войдите в медитацию.</li>
+              <li>С помощью внутреннего взора представьте всю свою предыдущую жизнь, начиная с самых ранних воспоминаний. Позвольте им заполнить вас, но смотрите на них как бы со стороны.</li>
+              <li>Следите за сценами своей жизни отрешённо, не позволяя появляться никаким эмоциям, — как историю жизни незнакомого вам человека.</li>
+              <li>Рассматривая эти сцены, скажите себе: «Теперь я свободен от всего этого и готов встретить будущее». Если чувствуете контакт с божественным, добавьте: «Бог, я отдаю всё это тебе. Оно всегда было и будет твоим. Да будет так».</li>
+              <li>Выйдите из медитации.</li>
+              <li>Откройте глаза. Регулярно повторяйте процедуру, пока не почувствуете, что полностью освободились от груза прошлого.</li>
+            </ol>
+          </div>
+        </article>
+
+        <article class="med-card reveal" data-cat="advanced">
+          <div class="med-top"><span class="med-cat">Повышенной сложности</span><span class="med-page">стр. 282</span></div>
+          <h3>Лодка жизни</h3>
+          <p>Притча о двух монахах, которые по разному отнеслись к перенесённой через
+             ручей девушке, учит оставлять прошлое на берегу. Цепляясь за прошлое
+             и ранясь о будущее, вы затягиваете кармический якорь.</p>
+          <div class="med-steps">
+            <button class="toggle" type="button" data-target="steps-boat" aria-expanded="false">Показать шаги (по мотивам раздела)</button>
+            <ol id="steps-boat">
+              <li>Примите удобную медитационную позу и войдите в медитацию.</li>
+              <li>Представьте плавание на лодке от одного берега к другому. Лодка оставляет на воде след — это ваше прошлое.</li>
+              <li>Наблюдайте, как след растворяется за кормой: что сделано, то сделано, и не нужно больше об этом сокрушаться.</li>
+              <li>Помните: если, плывя на лодке, вы будете смотреть назад, вы обязательно с чем-нибудь столкнётесь. Смотрите вперёд — так вы вовремя заметите угрожающую опасность.</li>
+              <li>Воспринимайте настоящее как должное и спокойно следите, как плывёт ваша лодка по реке жизни.</li>
+              <li>Выйдите из медитации и откройте глаза.</li>
+            </ol>
+          </div>
+        </article>
+
+        <article class="med-card reveal" data-cat="advanced">
+          <div class="med-top"><span class="med-cat">Повышенной сложности</span><span class="med-page">стр. 284</span></div>
+          <h3>Медитационная молитва</h3>
+          <p>Молитва как средство связи: направленность всех своих сил и энергии
+             на поток к мощному центру. Молитва с конкретной корыстной просьбой
+             неэффективна — она должна быть в максимально неопределённой форме,
+             а после неё остаётся «относиться с полным доверием к тому, что
+             происходит». Не пытайтесь учить кого-то молиться — каждый должен
+             найти свой способ, свою личную связь.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Подвал -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Медитация: основы теории и практики</h4>
+          <p>Интерактивный сайт, созданный по мотивам книги А. Архана
+             (Минск: ООО «Вида-Н», 2003. — 304 с.). Материалы сайта носят
+             просветительский характер и не заменяют книгу.</p>
+        </div>
+        <div>
+          <h4>Разделы</h4>
+          <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="theory.html">Теория</a></li>
+            <li><a href="practice.html">Практика</a></li>
+            <li><a href="mantra.html">Мантра ОМ</a></li>
+            <li><a href="about.html">О книге</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Начните с простого</h4>
+          <ul>
+            <li><a href="practice.html#breath">Дыхательные медитации</a></li>
+            <li><a href="practice.html#static">Статические позы</a></li>
+            <li><a href="mantra.html">Вибрация ОМ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-note">
+        <span>© <span data-year>2026</span> · Сайт по мотивам книги</span>
+        <span>UntoldArchive.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
